@@ -145,6 +145,22 @@ const PROJECTS = [
     repo: "https://github.com/Sammy65433/CP-325.9-Capstone-Project",
     live: "https://frontend-sports-training-tracker.onrender.com",
   },
+  {
+    title: "Flashcards Study App",
+    category: "AI coding challenge",
+    icon: "code",
+    image: "/images/flashcards.jpg",
+    imageAlt: "Flashcards Study App screenshot",
+    desc:
+      "A browser-based flashcards study app with multiple decks, card CRUD, study mode (flip, navigate, shuffle), search, and LocalStorage persistence.",
+    did:
+      "I built a single-page app with vanilla HTML/CSS/JS, accessible modals with focus trapping, a 3D flip animation, keyboard shortcuts, import/export JSON, and a simple spaced-repetition rating. Wrapped in a uv Python project for local serving.",
+    note:
+      "AI-assisted build; reviewed and refactored for correctness, accessibility, and consistency.",
+    tech: ["HTML", "CSS", "JavaScript", "Python", "uv"],
+    repo: "https://github.com/Sammy65433/933.4.1---An-AI-Coding-Challenge---Homework",
+    live: "https://ai-coding-challenge.onrender.com",
+  },
 ];
 
 const TECHNOLOGIES = [

@@ -38,6 +38,7 @@ SMS was tested in mock mode. Campaign consent, delivery reporting, and consisten
 - **DPS Professional Tax Services:** A business website with tax and real estate appointment workflows. [Visit website](https://www.dpstaxpro.com/)
 - **Ronald Morand Campaign Website:** A multilingual campaign website with media and donation links. [Visit website](https://rmorand2026.com)
 - **Sports Training Tracker:** A full-stack capstone for recording training sessions and goals. [Repository](https://github.com/Sammy65433/CP-325.9-Capstone-Project) · [Application](https://frontend-sports-training-tracker.onrender.com)
+- **Flashcards Study App:** A browser-based flashcards app with decks, cards, study mode, search, and persistence. [Repository](https://github.com/Sammy65433/933.4.1---An-AI-Coding-Challenge---Homework) · [Application](https://ai-coding-challenge.onrender.com)
 
 The campaign contact form’s submission handling needs verification. Sports Training Tracker’s login and registration do not verify passwords, and editing sessions and goals is future work.
 
