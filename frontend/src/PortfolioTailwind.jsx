@@ -161,11 +161,38 @@ const PROJECTS = [
     repo: "https://github.com/Sammy65433/933.4.1---An-AI-Coding-Challenge---Homework",
     live: "https://ai-coding-challenge.onrender.com",
   },
+  {
+    title: "LineLab",
+    category: "In development",
+    featured: true,
+    icon: "activity",
+    image: "/images/linelab.jpg",
+    imageAlt: "LineLab project preview",
+    desc:
+      "An in-progress project exploring line-based interactions and data visualization. Coming soon.",
+    did:
+      "Currently building the core interaction model, layout system, and data layer. Details and repo link will be added once the first milestone ships.",
+    note:
+      "Not yet published. Repository and live preview links will be added when the project is ready.",
+    tech: ["React", "Vite", "JavaScript", "CSS"],
+    repo: "",
+    live: "",
+    liveLabel: "Coming soon",
+  },
 ];
 
 const TECHNOLOGIES = [
   "All",
   ...new Set(PROJECTS.flatMap((project) => project.tech)),
+];
+
+const PROGRESS = [
+  { label: "React & Vite", value: 90 },
+  { label: "Node / Express", value: 82 },
+  { label: "MongoDB / Mongoose", value: 78 },
+  { label: "Electron", value: 70 },
+  { label: "AI / LLM Integration", value: 75 },
+  { label: "CSS / Tailwind", value: 85 },
 ];
 
 function Icon({ name, size = 20, className = "" }) {
@@ -343,6 +370,42 @@ function ProjectCard({ project }) {
   );
 }
 
+function ProgressSection() {
+  return (
+    <section id="progress" className="progress-section" aria-labelledby="progress-heading">
+      <div className="section-heading">
+        <div>
+          <p className="eyebrow">Growth telemetry</p>
+          <h2 id="progress-heading">Learning progress</h2>
+          <p className="section-description">
+            A live-style snapshot of skills I'm leveling up across the stack.
+          </p>
+        </div>
+        <span className="heading-icon">
+          <Icon name="activity" size={22} />
+        </span>
+      </div>
+
+      <div className="progress-grid">
+        {PROGRESS.map((item) => (
+          <div className="progress-row" key={item.label}>
+            <div className="progress-label">
+              <span>{item.label}</span>
+              <span className="progress-value">{item.value}%</span>
+            </div>
+            <div className="progress-track">
+              <div
+                className="progress-fill"
+                style={{ width: `${item.value}%` }}
+              />
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 export default function PortfolioTailwind() {
   const [active, setActive] = useState("All");
 
@@ -367,6 +430,7 @@ export default function PortfolioTailwind() {
 
           <nav aria-label="Main navigation" className="nav">
             <a href="#skills">Skills</a>
+            <a href="#progress">Progress</a>
             <a href="#projects">Projects</a>
             <a href={PROFILE.github}>GitHub</a>
           </nav>
@@ -466,6 +530,8 @@ export default function PortfolioTailwind() {
               ))}
             </ul>
           </section>
+
+          <ProgressSection />
 
           <section id="projects" className="projects-section">
             <div className="section-heading">
